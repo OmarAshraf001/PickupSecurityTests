@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T01:16:17 EET" name="Default suite" finished-at="2026-03-09T01:16:56 EET" duration-ms="39590">
+    <groups>
+      <group name="Pickup">
+        <method signature="PickupSecurityTests.testMissingAuthorization()[pri:1, instance:Security.PickupSecurityTests@a1153bc]" name="testMissingAuthorization" class="Security.PickupSecurityTests"/>
+        <method signature="PickupSecurityTests.testInvalidToken()[pri:2, instance:Security.PickupSecurityTests@a1153bc]" name="testInvalidToken" class="Security.PickupSecurityTests"/>
+        <method signature="PickupSecurityTests.testSQLInjection()[pri:3, instance:Security.PickupSecurityTests@a1153bc]" name="testSQLInjection" class="Security.PickupSecurityTests"/>
+        <method signature="PickupSecurityTests.testXSSInjection()[pri:4, instance:Security.PickupSecurityTests@a1153bc]" name="testXSSInjection" class="Security.PickupSecurityTests"/>
+        <method signature="PickupSecurityTests.testParcelValidation(int)[pri:5, instance:Security.PickupSecurityTests@a1153bc]" name="testParcelValidation" class="Security.PickupSecurityTests"/>
+        <method signature="PickupSecurityTests.testMissingRequiredFields()[pri:6, instance:Security.PickupSecurityTests@a1153bc]" name="testMissingRequiredFields" class="Security.PickupSecurityTests"/>
+        <method signature="PickupSecurityTests.testRateLimit()[pri:7, instance:Security.PickupSecurityTests@a1153bc]" name="testRateLimit" class="Security.PickupSecurityTests"/>
+      </group> <!-- Pickup -->
+    </groups>
+    <test started-at="2026-03-09T01:16:17 EET" name="Default test" finished-at="2026-03-09T01:16:56 EET" duration-ms="39590">
+      <class name="Security.PickupSecurityTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:17 EET" name="setup" finished-at="2026-03-09T01:16:17 EET" duration-ms="270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testMissingAuthorization()[pri:1, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:17 EET" name="testMissingAuthorization" finished-at="2026-03-09T01:16:19 EET" duration-ms="1330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMissingAuthorization -->
+        <test-method signature="testInvalidToken()[pri:2, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:19 EET" name="testInvalidToken" finished-at="2026-03-09T01:16:19 EET" duration-ms="322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidToken -->
+        <test-method signature="testSQLInjection()[pri:3, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:19 EET" name="testSQLInjection" finished-at="2026-03-09T01:16:19 EET" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSQLInjection -->
+        <test-method signature="testXSSInjection()[pri:4, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:19 EET" name="testXSSInjection" finished-at="2026-03-09T01:16:20 EET" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testXSSInjection -->
+        <test-method signature="testParcelValidation(int)[pri:5, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:20 EET" name="testParcelValidation" data-provider="parcelValues" finished-at="2026-03-09T01:16:20 EET" duration-ms="370" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testParcelValidation -->
+        <test-method signature="testParcelValidation(int)[pri:5, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:20 EET" name="testParcelValidation" data-provider="parcelValues" finished-at="2026-03-09T01:16:20 EET" duration-ms="321" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testParcelValidation -->
+        <test-method signature="testParcelValidation(int)[pri:5, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:20 EET" name="testParcelValidation" data-provider="parcelValues" finished-at="2026-03-09T01:16:21 EET" duration-ms="351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testParcelValidation -->
+        <test-method signature="testParcelValidation(int)[pri:5, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:21 EET" name="testParcelValidation" data-provider="parcelValues" finished-at="2026-03-09T01:16:21 EET" duration-ms="339" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testParcelValidation -->
+        <test-method signature="testParcelValidation(int)[pri:5, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:21 EET" name="testParcelValidation" data-provider="parcelValues" finished-at="2026-03-09T01:16:21 EET" duration-ms="308" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[999999]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testParcelValidation -->
+        <test-method signature="testMissingRequiredFields()[pri:6, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:21 EET" name="testMissingRequiredFields" finished-at="2026-03-09T01:16:22 EET" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMissingRequiredFields -->
+        <test-method signature="testRateLimit()[pri:7, instance:Security.PickupSecurityTests@a1153bc]" started-at="2026-03-09T01:16:22 EET" name="testRateLimit" finished-at="2026-03-09T01:16:56 EET" duration-ms="34884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRateLimit -->
+      </class> <!-- Security.PickupSecurityTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

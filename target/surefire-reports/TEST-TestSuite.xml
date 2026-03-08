@@ -1,0 +1,2089 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="13.174" tests="11" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1256"/>
+    <property name="java.class.path" value="D:\omar\0-Testing\java-sel\API_Security_task\target\test-classes;D:\omar\0-Testing\java-sel\API_Security_task\target\classes;C:\Users\hp\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\hp\.m2\repository\org\apache\groovy\groovy\4.0.16\groovy-4.0.16.jar;C:\Users\hp\.m2\repository\org\apache\groovy\groovy-xml\4.0.16\groovy-xml-4.0.16.jar;C:\Users\hp\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\hp\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\hp\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\hp\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\hp\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\hp\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\hp\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\hp\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\hp\.m2\repository\org\apache\groovy\groovy-json\4.0.16\groovy-json-4.0.16.jar;C:\Users\hp\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\hp\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\hp\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\hp\.m2\repository\org\testng\testng\7.10.1\testng-7.10.1.jar;C:\Users\hp\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\hp\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\hp\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Africa/Cairo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="D:\eclipse-java-2025-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\hp\AppData\Local\Temp\surefire5282528199536194039\surefirebooter-20260309013349092_3.jar C:\Users\hp\AppData\Local\Temp\surefire5282528199536194039 2026-03-09T01-33-45_951-jvmRun1 surefire-20260309013349092_1tmp surefire_0-20260309013349092_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\omar\0-Testing\java-sel\API_Security_task\target\test-classes;D:\omar\0-Testing\java-sel\API_Security_task\target\classes;C:\Users\hp\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\hp\.m2\repository\org\apache\groovy\groovy\4.0.16\groovy-4.0.16.jar;C:\Users\hp\.m2\repository\org\apache\groovy\groovy-xml\4.0.16\groovy-xml-4.0.16.jar;C:\Users\hp\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\hp\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\hp\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\hp\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\hp\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\hp\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\hp\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\hp\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\hp\.m2\repository\org\apache\groovy\groovy-json\4.0.16\groovy-json-4.0.16.jar;C:\Users\hp\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\hp\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\hp\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\hp\.m2\repository\org\testng\testng\7.10.1\testng-7.10.1.jar;C:\Users\hp\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\hp\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\hp\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\hp"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="D:\eclipse-java-2025-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\omar\0-Testing\java-sel\API_Security_task"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\hp\AppData\Local\Temp\surefire5282528199536194039\surefirebooter-20260309013349092_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+10-LTS"/>
+    <property name="user.name" value="hp"/>
+    <property name="stdout.encoding" value="Cp1256"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.9+10"/>
+    <property name="localRepository" value="C:\Users\hp\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\hp\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="D:\omar\0-Testing\java-sel\API_Security_task"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1256"/>
+    <property name="java.library.path" value="D:\eclipse-java-2025-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\hp\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\hp\bin;D:\eclipse-java-2025-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin\server;D:\eclipse-java-2025-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin;C:\Program Files\Microsoft MPI\Bin;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\110\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\Tools\Binn;C:\Program Files\Microsoft SQL Server\120\DTS\Binn;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn\ManagementStudio;C:\Program Files (x86)\Microsoft SQL Server\120\DTS\Binn;C:\Program Files\Polyspace\R2020a\runtime\win64;C:\Program Files\Polyspace\R2020a\bin;C:\Program Files\Polyspace\R2020a\polyspace\bin;D:\mingw32\mingw32\bin;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files\dotnet;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn;C:\Program Files\Microsoft SQL Server\160\Tools\Binn;C:\Program Files\Microsoft SQL Server\160\DTS\Binn;C:\Program Files\Azure Data Studio\bin;C:\Program Files (x86)\GitExtensions;C:\Program Files (x86)\GnuWin32\bin;D:\omar\advanced embedded\5-building process &amp; tool chain\xpack-openocd-0.12.0-4-win32-x64\xpack-openocd-0.12.0-4\bin;C:\Program Files\PuTTY;C:\ProgramData\Microsoft\Windows\Start Menu\Programs\JetBrains;C:\Program Files (x86)\STMicroelectronics\STM32 ST-LINK Utility\ST-LINK Utility;C:\Program Files\Java\jdk-21\bin;C:\Program Files\nodejs;D:\maven\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Program Files\WireGuard;C:\Users\hp\AppData\Local\Programs\Python\Launcher;C:\Program Files (x86)\Arm GNU Toolchain arm-none-eabi\13.3 rel1\bin;C:\Users\hp\AppData\Local\Microsoft\WindowsApps;C:\Users\hp\.dotnet\tools;C:\Program Files\Azure Data Studio\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.3\bin;C:\Users\hp\AppData\Local\Programs\Fiddler;C:\Users\hp\AppData\Roaming\npm;C:\Users\hp\AppData\Local\Programs\Microsoft VS Code\bin;%USERPROFILE%\AppData\Local\Microsoft\WindowsApps;D:\eclipse-java-2025-06-R-win32-x86_64\eclipse;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1256"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.9+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testMissingAuthorization" classname="Security.PickupSecurityTests" time="1.63">
+    <failure message="1 expectation failed.&#10;Expected status code &lt;401&gt; but was &lt;404&gt;.&#10;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <401> but was <404>.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at Security.PickupSecurityTests.testMissingAuthorization(PickupSecurityTests.java:71)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[HTTP/1.1 404 Not found
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 196
+
+<html>
+  <head>
+    <title>404 Not found</title>
+  </head>
+  <body>
+    <h1>Not found</h1>
+
+The requested URL /pickups was not found on this server  </body>
+</html>
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidToken" classname="Security.PickupSecurityTests" time="0.018">
+    <failure message="1 expectation failed.&#10;Expected status code (is &lt;401&gt; or is &lt;403&gt;) but was &lt;400&gt;.&#10;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+1 expectation failed.
+Expected status code (is <401> or is <403>) but was <400>.
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:84)
+	at Security.PickupSecurityTests.testInvalidToken(PickupSecurityTests.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testSQLInjection" classname="Security.PickupSecurityTests" time="0.096">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testXSSInjection" classname="Security.PickupSecurityTests" time="0.103">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testParcelValidation[0](1)" classname="Security.PickupSecurityTests" time="0.099">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testParcelValidation[-1](2)" classname="Security.PickupSecurityTests" time="0.098">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testParcelValidation[1](3)" classname="Security.PickupSecurityTests" time="0.101">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testParcelValidation[10](4)" classname="Security.PickupSecurityTests" time="0.1">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testParcelValidation[999999](5)" classname="Security.PickupSecurityTests" time="0.101">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testMissingRequiredFields" classname="Security.PickupSecurityTests" time="0.101">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+  <testcase name="testRateLimit" classname="Security.PickupSecurityTests" time="10.187">
+    <system-out><![CDATA[HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:53 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:53 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:53 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:55 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:33:57 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:00 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+HTTP/1.1 400 Bad Request
+MS-Author-Via: DAV
+DAV: 1,2,<http://www.oracle.com/xdb/webdav/props>
+Server: Oracle XML DB/Oracle Database
+Date: Sun, 08 Mar 2026 23:34:02 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 214
+
+<html>
+  <head>
+    <title>400 Bad Request</title>
+  </head>
+  <body>
+    <h1>Bad Request</h1>
+
+The HTTP client sent a request that this server could not understand.  </body>
+</html>
+]]></system-out>
+  </testcase>
+</testsuite>
