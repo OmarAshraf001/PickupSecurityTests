@@ -4,8 +4,9 @@
   <test thread-count="5" name="Test">
    <groups>
             <run>
-                <include name="Pickup"/>
-               
+                <include name="Pickup"/>  
+                <include name="BankInfo"/> 
+                 <include name="ForgetPassword"/>
                 
             </run>
         </groups>

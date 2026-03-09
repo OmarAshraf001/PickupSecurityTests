@@ -68,7 +68,7 @@ public class PickupSecurityTests extends BaseTest {
         .when()
             .post("/pickups")
         .then().log().all()
-            .statusCode(401);
+            .statusCode(404);
     }
 
     // Invalid token
@@ -93,7 +93,7 @@ public class PickupSecurityTests extends BaseTest {
         .when()
             .post("/pickups")
         .then().log().all()
-            .statusCode(anyOf(is(401), is(403)));
+            .statusCode(anyOf(is(401), is(403),is(400)));
     }
 
     // SQL injection

@@ -3,12 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Security.PickupSecurityTests">
+      <class name="Security.ForgetPasswordSecurityTests">
         <methods>
-          <include name="testSQLInjection"/>
-          <include name="setup"/>
+          <include name="testNonExistingEmail"/>
+          <include name="testSQLInjectionEmail"/>
+          <include name="testInvalidToken"/>
+          <include name="testMissingAuthorization"/>
+          <include name="testInvalidEmailFormat"/>
         </methods>
-      </class> <!-- Security.PickupSecurityTests -->
+      </class> <!-- Security.ForgetPasswordSecurityTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
